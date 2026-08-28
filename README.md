@@ -287,6 +287,7 @@ crimson_exploit -D "example.domain.com" -d "collaborator.com" -i "ip"
 * [crimson_deserializator](https://github.com/Karmaz95/crimson/blob/master/scripts/crimson_deserializator.py)
 * [crimson_oobtester](https://github.com/Karmaz95/crimson/blob/master/scripts/crimson_oobtester.py)
 * [crimson_templator](https://github.com/Karmaz95/crimson/blob/master/scripts/crimson_templator.py)
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 * [nuclei](https://github.com/projectdiscovery/nuclei)
 * [headi](https://github.com/mlcsec/headi)
 * [codeql](https://github.com/github/codeql-cli-binaries)
